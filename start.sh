@@ -19,4 +19,4 @@ if [ ! -f "$CONFIG_DIR/ASF.json" ]; then
 EOF
 fi
 
-exec ./ArchiSteamFarm.sh --no-restart --process-required --system-required
+exec ArchiSteamFarm --no-restart --process-required
